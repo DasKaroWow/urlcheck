@@ -10,6 +10,8 @@ import (
 )
 
 func main() {
+	Test()
+	os.Exit(0)
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
 	defer stop()
 
