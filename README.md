@@ -123,6 +123,11 @@ go build -o urlcheck .
 ./urlcheck --file urls.txt
 ```
 
-## License
+## Status
 
 Personal learning project.
+
+## License
+
+This project is licensed under the MIT License.
+See the LICENSE file for details.
